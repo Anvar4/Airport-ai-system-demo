@@ -29,6 +29,12 @@ npm install
 npm run dev
 ```
 
+Ildizdagi `index.html` va `assets/` saytning yigʻilgan (GitHub Pages'dagi) versiyasi, shuning uchun `npm run dev` avval shu tayyor versiyani ochadi. `src/` ustida ishlash uchun `index.html` dagi `/assets/...` ga ulangan `script` va `link` qatorlari oʻrniga quyidagini yozing:
+
+```html
+<script type="module" src="/src/main.jsx"></script>
+```
+
 | Buyruq | Vazifasi |
 |---|---|
 | `npm run build` | Loyihani `dist/` ga yigʻadi |
